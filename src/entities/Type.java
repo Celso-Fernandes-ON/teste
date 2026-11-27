@@ -1,3 +1,3 @@
 package entities;
 
-public enum Type {MOTO, CARRO, EV}
+public enum Type {MOTO, CONVENCIONAL, ELETRICO}
